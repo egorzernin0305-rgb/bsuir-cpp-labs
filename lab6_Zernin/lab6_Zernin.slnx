@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab6_Zernin/lab6_Zernin.vcxproj" Id="53134677-4f7a-4b17-be8e-c1fb103a0ffc" />
+</Solution>
